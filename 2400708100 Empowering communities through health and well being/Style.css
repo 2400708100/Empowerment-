@@ -1,0 +1,116 @@
+/*==== GeneralPage Style ====*/
+body{
+    font-family:"poppins" ,sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+    background-color: rgb(0,77,102);
+}
+/*=====Navbar=====*/
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: rgb(0,119,182);
+    padding: 15px 40px;
+}.il{
+    display: flex; space-between;
+    align-items: center;
+    background-color: rgb(0,119,182);
+    padding: 15px 40px; 
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Logo image {
+    width: 55px;
+    height: 55px;
+}
+.Logo h2 {
+    font-size: 1,5em;
+    color: white;
+    margin: 0;
+}
+.logo span{
+    font-weight: normal;
+    font-size: 0.6em;
+    color: rgb(202,240,248);
+}
+.Navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+.Navbar ul li a:hover{
+    color: rgb(144,224,239);
+}
+/*====Hero section======*/
+.hero{
+    background: -moz-linear-gradient(rgba(0,0,0,0.5);rgba(0,0,0,0.5)),
+    url('images/gallery-5-p.jpg') no-repeat center center/cover;
+    text-align: center;
+    padding: 120px 20px;
+}
+.hero -text{
+    max-width: 700px;
+    margin: auto;
+}
+.hero h1 {
+    font-size: 2.2em;
+    color: white;
+    margin-bottom: 20px;
+}
+.hero p{
+    font-size: 1.1em;
+    color: rgb(202,240,248);
+}
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: rgb(0,180,216);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+.btn:hover{
+    background-color: rgb(0,119,182);
+}
+/*=====Image Section =====*/
+.image-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: rgba(0,0,0,0.4);
+    padding: 50px 20px;
+    gap: 30px;
+}
+.image-box {
+    width: 300px;
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.image-box img {
+    width: 100%;
+    border-radius: 8px;
+}
+.image-box p {
+    margin-top: 10px;
+    font-size: 1em;
+    color: rgb(202,240,248);
+}
+/*===== Footer =====*/
+footer {
+    margin-bottom: auto;
+    padding: 20px;
+    background-color: rgb(0,51,77);
+    color: white;
+    font-size: 0.9em;
